@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Ayush Tomar — creative engineering mixtape</title>
+  <desc id="desc">A dark editorial poster with bold typography, a cassette illustration, and the words products, open source, and creative code.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111318"/>
+      <stop offset="0.58" stop-color="#191923"/>
+      <stop offset="1" stop-color="#25202a"/>
+    </linearGradient>
+    <linearGradient id="tape" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4eee3"/>
+      <stop offset="1" stop-color="#d8d0c3"/>
+    </linearGradient>
+    <linearGradient id="label" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff6548"/>
+      <stop offset="1" stop-color="#ff9a62"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#ffffff" stroke-opacity=".055" stroke-width="1"/>
+    </pattern>
+    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#f4eee3" opacity=".16"/>
+    </pattern>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="360" fill="url(#bg)"/>
+  <rect width="1200" height="360" fill="url(#grid)"/>
+  <circle cx="1030" cy="165" r="215" fill="#8f83ff" opacity=".10"/>
+  <circle cx="1030" cy="165" r="165" fill="none" stroke="#8f83ff" stroke-width="1.5" opacity=".22"/>
+  <circle cx="1030" cy="165" r="190" fill="none" stroke="#ff7657" stroke-width="1" stroke-dasharray="3 9" opacity=".35"/>
+  <path d="M0 315 C190 270 290 370 470 320 S760 260 930 315 S1110 360 1200 315" fill="none" stroke="#d9ff72" stroke-width="1.5" opacity=".24"/>
+  <rect x="0" y="0" width="18" height="360" fill="#ff6548"/>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="66" y="58" fill="#d9ff72" font-size="13" font-weight="700" letter-spacing="3.4">PERSONAL MIXTAPE  /  VOL. 01</text>
+    <text x="64" y="166" fill="#f4eee3" font-size="91" font-weight="800" letter-spacing="-5">AYUSH</text>
+    <text x="66" y="247" fill="#f4eee3" font-size="76" font-weight="800" letter-spacing="-3.5">TOMAR<span fill="#ff7657">.</span></text>
+    <text x="70" y="292" fill="#c8c3d1" font-size="14" font-weight="600" letter-spacing="2.1">COMPUTER SCIENCE  ·  PRODUCT ENGINEERING  ·  OPEN SOURCE</text>
+    <text x="70" y="330" fill="#898694" font-size="11" letter-spacing="2.5">BUILD USEFUL THINGS. MAKE THEM FEEL RIGHT.</text>
+  </g>
+
+  <!-- Cassette shadow and body -->
+  <rect x="793" y="77" width="330" height="222" rx="22" fill="#000000" opacity=".42" filter="url(#shadow)"/>
+  <g transform="rotate(-5 960 180)">
+    <rect x="790" y="67" width="330" height="222" rx="20" fill="url(#tape)"/>
+    <rect x="804" y="81" width="302" height="194" rx="13" fill="#25242b"/>
+    <rect x="819" y="96" width="272" height="45" rx="6" fill="url(#label)"/>
+    <text x="837" y="124" fill="#17171b" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="800" letter-spacing="2">SIDE A  /  BUILD</text>
+    <text x="1074" y="124" text-anchor="end" fill="#17171b" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="1.4">AY–01</text>
+
+    <rect x="820" y="151" width="270" height="91" rx="9" fill="#111217" stroke="#55515c" stroke-width="1.2"/>
+    <circle cx="882" cy="195" r="31" fill="#e8e0d4"/>
+    <circle cx="882" cy="195" r="21" fill="#34313b"/>
+    <circle cx="882" cy="195" r="7" fill="#ff7657"/>
+    <circle cx="1028" cy="195" r="31" fill="#e8e0d4"/>
+    <circle cx="1028" cy="195" r="21" fill="#34313b"/>
+    <circle cx="1028" cy="195" r="7" fill="#ff7657"/>
+    <path d="M882 195 L928 179 L982 179 L1028 195 L982 211 L928 211 Z" fill="none" stroke="#d9ff72" stroke-width="2" opacity=".85"/>
+    <path d="M925 178 L925 212 M985 178 L985 212" stroke="#d9ff72" stroke-width="1.5" opacity=".65"/>
+
+    <rect x="844" y="251" width="222" height="11" rx="5.5" fill="#bcb3a7"/>
+    <circle cx="824" cy="256" r="4" fill="#ff7657"/>
+    <circle cx="1086" cy="256" r="4" fill="#8f83ff"/>
+    <text x="955" y="282" text-anchor="middle" fill="#25242b" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="700" letter-spacing="2">PLAY  ·  PAUSE  ·  REPEAT</text>
+  </g>
+
+  <g font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="2">
+    <text x="805" y="42" fill="#ff9a62">SIDE B / EXPLORE</text>
+    <text x="1125" y="332" text-anchor="end" fill="#d9ff72">EST. IN CURIOSITY</text>
+  </g>
+  <rect x="1164" y="25" width="10" height="10" fill="#d9ff72"/>
+  <rect x="1180" y="25" width="10" height="10" fill="#ff7657"/>
+  <rect x="1196" y="25" width="4" height="10" fill="#8f83ff"/>
+</svg>

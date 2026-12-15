@@ -1,0 +1,47 @@
+name: Refresh profile visuals
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "23 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v7
+
+      - name: Render GitHub profile cards
+        uses: seijikohara/profile-cards-action@v1
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          username: ayush-writes-code
+          cards: overview,contributions,repositories,languages
+          layout: combined
+          output-dir: publish
+          themes: light,dark
+          palette: orange
+          commit: false
+
+      - name: Generate contribution snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ayush-writes-code
+          outputs: |
+            publish/github-snake.svg
+            publish/github-snake-dark.svg?palette=github-dark
+
+      # Generated assets are published to `output`, never committed to `main`.
+      - name: Publish generated SVGs
+        uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          target_branch: output
+          build_dir: publish
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
